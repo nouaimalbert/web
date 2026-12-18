@@ -62,7 +62,21 @@ img, video, iframe {
 }
 
 .cover {
-    width: 150px;
+    width: 180px;
+    border-radius: 8px;
+}
+
+.item {
+    display: flex;
+    gap: 20px;
+}
+
+.text {
+    width: 480px;
+}
+
+.wide {
+    width: 250px;
     border-radius: 8px;
 }
 
