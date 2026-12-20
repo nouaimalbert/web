@@ -8,12 +8,13 @@
 </head>
 <body>
 
+    <!-- Bandeau en haut, pareil sur toutes les pages -->
     <header id="top">
-        <img src="images/logo.png" alt="Logo NA, initials of Nouaim Albert" width="110" height="110">
         <h1>Nouaim Albert</h1>
-        <p>Networks &amp; Telecommunications student - Future cybersecurity expert</p>
+        <p>First-year student in BUT R&amp;T at the IUT of Vélizy</p>
     </header>
 
+    <!-- Menu : la classe active montre la page ouverte -->
     <nav>
         <ul>
             <li><a href="index.html">Home</a></li>
@@ -27,7 +28,7 @@
 
     <main>
         <h2>An introduction to my town</h2>
-        <p>Listen to this short audio to discover my town, Maurepas.</p>
+        <p>Listen to this audio to discover my town, Maurepas.</p>
 
         <p class="center">
             <audio controls>
@@ -36,11 +37,12 @@
             </audio>
         </p>
 
-        <h2>Explore Maurepas</h2>
-        <p>Click on a coloured icon on the map!</p>
+        <h2>Map of Maurepas</h2>
+        <p>Click on the coloured icons to see the places on OpenStreetMap.</p>
         <p class="center">
             <img src="images/town.png" alt="Map of Maurepas" usemap="#town-map" width="608" height="350">
         </p>
+        <!-- Image cliquable : chaque zone est un cercle (x, y, rayon) en pixels -->
         <map name="town-map">
             <area shape="circle" coords="257,172,16" href="https://www.openstreetmap.org/search?query=Eglise+Maurepas" target="_blank" rel="noopener" alt="Church of Maurepas">
             <area shape="circle" coords="356,50,16" href="https://www.openstreetmap.org/search?query=La+Poste+Maurepas" target="_blank" rel="noopener" alt="Post office">
